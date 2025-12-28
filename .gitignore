@@ -19,6 +19,7 @@
 
 # production
 /build
+/sql-queries
 
 # misc
 .DS_Store
